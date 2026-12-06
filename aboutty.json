@@ -177,7 +177,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "14\n",
+          "value": "12\n",
           "color": "#facc15",
           "bold": true
         },
@@ -195,7 +195,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2026-12-05T12:16:32Z",
+          "value": "2026-12-06T12:13:56Z",
           "color": "#94a3b8",
           "bold": true
         }
@@ -214,7 +214,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2025-12-05..2026-12-05\n",
+          "value": "2025-12-06..2026-12-06\n",
           "color": "#94a3b8",
           "bold": true
         },
@@ -223,7 +223,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "3,914\n",
+          "value": "3,910\n",
           "color": "#6ee7b7",
           "bold": true
         },
@@ -232,7 +232,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "815\n",
+          "value": "812\n",
           "color": "#93c5fd",
           "bold": true
         },
@@ -241,7 +241,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "107\n",
+          "value": "106\n",
           "color": "#c084fc",
           "bold": true
         },
@@ -268,7 +268,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "303\n",
+          "value": "301\n",
           "color": "#8bd5ca",
           "bold": true
         },
@@ -332,7 +332,7 @@
           "color": "#8bd5ca"
         },
         {
-          "value": "2026-12-03\n",
+          "value": "2026-12-05\n",
           "color": "#94a3b8"
         },
         {
@@ -396,6 +396,32 @@
       "typingIntervalMs": 0,
       "text": [
         {
+          "value": "2026-12-05 ",
+          "color": "#94a3b8"
+        },
+        {
+          "value": "push         ",
+          "color": "#6ee7b7",
+          "bold": true
+        },
+        {
+          "value": "pushed to Lethephobia/appletheia\n",
+          "color": "#cbd5e1"
+        },
+        {
+          "value": "2026-12-05 ",
+          "color": "#94a3b8"
+        },
+        {
+          "value": "star         ",
+          "color": "#facc15",
+          "bold": true
+        },
+        {
+          "value": "starred higurashi-ai/Haru\n",
+          "color": "#cbd5e1"
+        },
+        {
           "value": "2026-12-03 ",
           "color": "#94a3b8"
         },
@@ -431,33 +457,7 @@
           "bold": true
         },
         {
-          "value": "starred a2ui-project/a2ui\n",
-          "color": "#cbd5e1"
-        },
-        {
-          "value": "2026-11-19 ",
-          "color": "#94a3b8"
-        },
-        {
-          "value": "star         ",
-          "color": "#facc15",
-          "bold": true
-        },
-        {
-          "value": "starred gmsol-labs/gmx-solana\n",
-          "color": "#cbd5e1"
-        },
-        {
-          "value": "2026-11-13 ",
-          "color": "#94a3b8"
-        },
-        {
-          "value": "push         ",
-          "color": "#6ee7b7",
-          "bold": true
-        },
-        {
-          "value": "pushed to Lethephobia/soletheia",
+          "value": "starred a2ui-project/a2ui",
           "color": "#cbd5e1"
         }
       ]
