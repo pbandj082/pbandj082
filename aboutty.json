@@ -195,7 +195,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2026-12-18T09:52:00Z",
+          "value": "2026-12-19T09:27:14Z",
           "color": "#94a3b8",
           "bold": true
         }
@@ -214,7 +214,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2025-12-18..2026-12-18\n",
+          "value": "2025-12-19..2026-12-19\n",
           "color": "#94a3b8",
           "bold": true
         },
@@ -223,7 +223,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "3,850\n",
+          "value": "3,848\n",
           "color": "#6ee7b7",
           "bold": true
         },
@@ -268,7 +268,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "299\n",
+          "value": "298\n",
           "color": "#8bd5ca",
           "bold": true
         },
@@ -286,7 +286,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2,912\n",
+          "value": "2,910\n",
           "color": "#94a3b8",
           "bold": true
         }
@@ -396,6 +396,19 @@
       "typingIntervalMs": 0,
       "text": [
         {
+          "value": "2026-12-18 ",
+          "color": "#94a3b8"
+        },
+        {
+          "value": "star         ",
+          "color": "#facc15",
+          "bold": true
+        },
+        {
+          "value": "starred Lethephobia/soletheia\n",
+          "color": "#cbd5e1"
+        },
+        {
           "value": "2026-12-17 ",
           "color": "#94a3b8"
         },
@@ -444,20 +457,7 @@
           "bold": true
         },
         {
-          "value": "pushed to Lethephobia/soletheia\n",
-          "color": "#cbd5e1"
-        },
-        {
-          "value": "2026-12-06 ",
-          "color": "#94a3b8"
-        },
-        {
-          "value": "push         ",
-          "color": "#6ee7b7",
-          "bold": true
-        },
-        {
-          "value": "pushed to Lethephobia/appletheia",
+          "value": "pushed to Lethephobia/soletheia",
           "color": "#cbd5e1"
         }
       ]
