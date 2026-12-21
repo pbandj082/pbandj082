@@ -195,7 +195,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2026-12-20T09:34:45Z",
+          "value": "2026-12-21T10:54:48Z",
           "color": "#94a3b8",
           "bold": true
         }
@@ -214,7 +214,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2025-12-20..2026-12-20\n",
+          "value": "2025-12-21..2026-12-21\n",
           "color": "#94a3b8",
           "bold": true
         },
@@ -223,7 +223,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "3,838\n",
+          "value": "3,842\n",
           "color": "#6ee7b7",
           "bold": true
         },
@@ -250,7 +250,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "28\n",
+          "value": "29\n",
           "color": "#fb7185",
           "bold": true
         },
@@ -268,7 +268,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "296\n",
+          "value": "297\n",
           "color": "#8bd5ca",
           "bold": true
         },
@@ -286,7 +286,7 @@
           "color": "#94a3b8"
         },
         {
-          "value": "2,907\n",
+          "value": "2,910\n",
           "color": "#94a3b8",
           "bold": true
         }
@@ -396,6 +396,32 @@
       "typingIntervalMs": 0,
       "text": [
         {
+          "value": "2026-12-21 ",
+          "color": "#94a3b8"
+        },
+        {
+          "value": "issue        ",
+          "color": "#fb7185",
+          "bold": true
+        },
+        {
+          "value": "opened Lethephobia/appletheia\n",
+          "color": "#cbd5e1"
+        },
+        {
+          "value": "2026-12-19 ",
+          "color": "#94a3b8"
+        },
+        {
+          "value": "push         ",
+          "color": "#6ee7b7",
+          "bold": true
+        },
+        {
+          "value": "pushed to Lethephobia/soletheia\n",
+          "color": "#cbd5e1"
+        },
+        {
           "value": "2026-12-18 ",
           "color": "#94a3b8"
         },
@@ -423,32 +449,6 @@
         },
         {
           "value": "2026-12-16 ",
-          "color": "#94a3b8"
-        },
-        {
-          "value": "push         ",
-          "color": "#6ee7b7",
-          "bold": true
-        },
-        {
-          "value": "pushed to Lethephobia/soletheia\n",
-          "color": "#cbd5e1"
-        },
-        {
-          "value": "2026-12-13 ",
-          "color": "#94a3b8"
-        },
-        {
-          "value": "push         ",
-          "color": "#6ee7b7",
-          "bold": true
-        },
-        {
-          "value": "pushed to Lethephobia/soletheia\n",
-          "color": "#cbd5e1"
-        },
-        {
-          "value": "2026-12-10 ",
           "color": "#94a3b8"
         },
         {
